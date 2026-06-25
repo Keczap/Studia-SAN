@@ -1,0 +1,8 @@
+<nav>
+    <ul>
+        <li><a href="#origins">Historia</a></li>
+        <li><a href="#details">Szczegóły</a></li>
+        <li><a href="#variations">Warianty</a></li>
+        <li><a href="#grandmasters">Arcymistrzowie</a></li>
+    </ul>
+</nav>

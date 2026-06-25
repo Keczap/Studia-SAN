@@ -1,0 +1,9 @@
+<div class="author-badge">
+    <span><strong>Autor:</strong> @Autor</span>
+    <span><strong>Nr indeksu:</strong> @Indeks</span>
+</div>
+
+@code {
+    private string Autor = "Kacper Czap";
+    private string Indeks = "126070";
+}

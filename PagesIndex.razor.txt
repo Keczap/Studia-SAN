@@ -1,0 +1,132 @@
+@page "/"
+
+<header>
+    <h1>The Sokolsky Opening</h1>
+    <p>Nietypowe otwarcie szachowe znane również jako Orangutan Opening lub Polish Opening</p>
+</header>
+
+<main>
+    <section id="origins">
+        <h2>Historia otwarcia</h2>
+        <div class="flex-container">
+            <div class="flex-text">
+                <p>
+                    The Sokolsky Opening rozpoczyna się ruchem <strong>1. b4</strong>.
+                    Jest to nieregularne otwarcie szachowe oznaczone kodem ECO A00.
+                </p>
+                <p>
+                    Jednym z pierwszych znanych zastosowań tego otwarcia była partia
+                    Bernharda Fleissiga przeciwko Carlowi Schlechterowi w 1893 roku.
+                </p>
+                <p>
+                    Największą popularność debiut zdobył dzięki Savielly'emu Tartakowerowi,
+                    który wykorzystał go podczas turnieju w Nowym Jorku w 1924 roku.
+                </p>
+                <p>
+                    Nazwa „Orangutan Opening” pochodzi od wizyty w zoo Bronx Zoo,
+                    gdzie Tartakower konsultował wybór ruchu z orangutanem o imieniu Susan.
+                </p>
+            </div>
+            <div class="image-container">
+                <img src="images/sokolsky.jpg" alt="Szachownica - Sokolsky Opening" class="opening-image">
+            </div>
+        </div>
+    </section>
+
+    <section id="details">
+        <h2>Szczegóły otwarcia</h2>
+        <p>
+            Debiut Sokolskiego opiera się głównie na grze na skrzydle hetmańskim
+            oraz kontroli pól f6 i g7.
+        </p>
+        <p>
+            Najpopularniejsze odpowiedzi czarnych to:
+        </p>
+        <ul>
+            <li><strong>1...e5</strong> – walka o centrum</li>
+            <li><strong>1...d5</strong> – klasyczne ustawienie pionów</li>
+            <li><strong>1...f5</strong> – agresywna odpowiedź</li>
+            <li><strong>1...c5</strong> – Birmingham Gambit</li>
+            <li><strong>1...Nf6</strong> – spokojny rozwój figur</li>
+        </ul>
+        <table>
+            <thead>
+                <tr>
+                    <th>Ruch</th>
+                    <th>Nazwa wariantu</th>
+                    <th>Charakterystyka</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1...c5</td>
+                    <td>Birmingham Gambit</td>
+                    <td>Agresywna i ostra gra</td>
+                </tr>
+                <tr>
+                    <td>1...c6</td>
+                    <td>Outflank Variation</td>
+                    <td>Przygotowanie ataku na skrzydle</td>
+                </tr>
+                <tr>
+                    <td>1...e5</td>
+                    <td>Bugayev Attack</td>
+                    <td>Silna kontrola centrum</td>
+                </tr>
+                <tr>
+                    <td>1...Nf6</td>
+                    <td>Polish Spike</td>
+                    <td>Dynamiczny rozwój</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="variations">
+        <h2>Najważniejsze warianty</h2>
+        <div class="variations">
+            <div class="card">
+                <h3>Symmetrical Variation</h3>
+                <p>Rozpoczyna się ruchem 1...b5. Obie strony grają symetrycznie.</p>
+            </div>
+            <div class="card">
+                <h3>Wolferts Gambit</h3>
+                <p>Wariant po 1...e5 2.Bb2 c5, prowadzący do agresywnej gry.</p>
+            </div>
+            <div class="card">
+                <h3>Tartakower Gambit</h3>
+                <p>Bardzo taktyczny wariant związany z ruchem 3.e4.</p>
+            </div>
+            <div class="card">
+                <h3>German Defense</h3>
+                <p>Strategiczna obrona oparta na szybkim rozwoju figur.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="grandmasters">
+        <h2>Znani gracze korzystający z debiutu</h2>
+        <div class="flex-container">
+            <div class="card">
+                <h3>Savielly Tartakower</h3>
+                <p>Spopularyzował debiut podczas turnieju w Nowym Jorku w 1924 roku.</p>
+            </div>
+            <div class="card">
+                <h3>Alexei Sokolsky</h3>
+                <p>Napisał książkę „Debyut 1 b2-b4”, dzięki której otwarcie otrzymało swoją nazwę.</p>
+            </div>
+            <div class="card">
+                <h3>Magnus Carlsen</h3>
+                <p>W 2021 roku mistrz świata wykorzystał otwarcie przeciwko Hikaru Nakamurze i Wesleyowi So.</p>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>Strona edukacyjna o debiucie Sokolskiego | HTML5 + CSS3 + Flexbox</p>
+    <br>
+    <p><strong>Autor:</strong> Kacper Czap</p>
+    <p><strong>Uczelnia:</strong> SAN</p>
+    <p><strong>Nr indeksu:</strong> 126070</p>
+</footer>
